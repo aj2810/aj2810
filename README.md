@@ -56,6 +56,7 @@ Completed practical web-development assignments covering HTML, CSS, Bootstrap, J
 
 ## Connect
 
+- **Portfolio:** [aj2810.github.io](https://aj2810.github.io/)
 - **LinkedIn:** [linkedin.com/in/ajinkya-girase](https://www.linkedin.com/in/ajinkya-girase/)
 - **Email:** [ajinkyagirase8@gmail.com](mailto:ajinkyagirase8@gmail.com)
 
